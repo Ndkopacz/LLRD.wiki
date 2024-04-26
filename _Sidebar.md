@@ -19,6 +19,9 @@
 * [Pull Request Review](Pull-Request-Review)
 * [Review Checklist](Review-Checklist)
 
+### Technologies
+* [Planning Software's](Planning-Software's)
+
 ### Team
 * [Member](Members)
 * [Working Preferences](Working-Preferences)

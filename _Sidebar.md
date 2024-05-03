@@ -23,5 +23,5 @@
 * [Planning Software's](Planning-Software's)
 
 ### Team
-* [Member](Members)
+* [Members](Members)
 * [Working Preferences](Working-Preferences)

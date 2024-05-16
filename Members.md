@@ -4,3 +4,10 @@ I am double majoring in computer science and electrical engineering with an expe
 * Personal Email: Ndkopacz@gmail.com
 * School Email: ndkopacz@colostate.edu
 * Github username: Ndkopacz
+
+## Sample
+<img src="https://github.com/Ndkopacz/LaunchLandRechargeDrone/blob/main/images/Stock-MemberPhoto.jpg"/><br>
+Say a little bit about yourself
+* Personal Email: 
+* School Email: 
+* Github username: 

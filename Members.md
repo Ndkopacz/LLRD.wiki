@@ -1,0 +1,6 @@
+## Nathan Kopacz
+<img src="https://github.com/Ndkopacz/LaunchLandRechargeDrone/blob/main/images/Ndkopacz-MemberPhoto.jpg"/><br>
+I am double majoring in computer science and electrical engineering with an expected graduation date of May 2025. I am highly passionate in the fields of data science and machine learning though I always seem to have some pet project that takes me in a new direction. Currently I am gaining practical experience with machine learning practices at Northrop Grumman and intend to attend grad school for machine learning.
+* Personal Email: Ndkopacz@gmail.com
+* School Email: ndkopacz@colostate.edu
+* Github username: Ndkopacz

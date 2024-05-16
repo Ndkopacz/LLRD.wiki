@@ -1,16 +1,16 @@
 ## [LLR Drone](Home)
 
-### Phases
+### Sprints
 
-* [Phase 1](Phase-1)
-* [Phase 2](Phase-2)
-* [Phase 3](Phase-3)
-* [Phase 4](Phase-4)
-* [Phase 5](Phase-5)
-* [Phase 6](Phase-6)
-* [Phase 7](Phase-7)
-* [Phase 8](Phase-8)
-* [Phase 9](Phase-9)
+* [Sprint 1](Sprint-1)
+* [Sprint 2](Sprint-2)
+* [Sprint 3](Sprint-3)
+* [Sprint 4](Sprint-4)
+* [Sprint 5](Sprint-5)
+* [Sprint 6](Sprint-6)
+* [Sprint 7](Sprint-7)
+* [Sprint 8](Sprint-8)
+* [Sprint 9](Sprint-9)
 
 ### Reviews
 * [Inspection 1](Inspection-1)

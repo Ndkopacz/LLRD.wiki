@@ -4,6 +4,7 @@ I am double majoring in computer science and electrical engineering with an expe
 * Personal Email: Ndkopacz@gmail.com
 * School Email: ndkopacz@colostate.edu
 * Github username: Ndkopacz
+
 Availability: After 6pm work days and most weekend.
 
 ## Sample

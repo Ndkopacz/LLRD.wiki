@@ -4,7 +4,7 @@ I am double majoring in computer science and electrical engineering with an expe
 * Personal Email: Ndkopacz@gmail.com
 * School Email: ndkopacz@colostate.edu
 * Phone: (719) 464-8793
-* Github username: Ndkopacz
+* GitHub username: Ndkopacz
 * Discord username: NDKopacz
 * Availability: After 6pm work days and most weekend.
 
@@ -13,7 +13,7 @@ I am double majoring in computer science and electrical engineering with an expe
 Say a little bit about yourself
 * Personal Email: 
 * School Email: 
-* Phone: ~optional~
-* Github username: 
+* Phone: *optional*
+* GitHub username: 
 * Discord username: 
 * Availability: 

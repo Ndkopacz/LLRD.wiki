@@ -13,7 +13,7 @@ I am double majoring in computer science and electrical engineering with an expe
 Say a little bit about yourself
 * Personal Email: 
 * School Email: 
-* Phone: !!OPTIONAL!!
+* Phone: ~optional~
 * Github username: 
 * Discord username: 
 * Availability: 

@@ -11,9 +11,9 @@ I am double majoring in computer science and electrical engineering with an expe
 ## Sample
 <img src="https://github.com/Ndkopacz/LaunchLandRechargeDrone/blob/main/images/Stock-MemberPhoto.jpg"/><br>
 Say a little bit about yourself
-* Personal Email: 
+* Personal Email: *optional* 
 * School Email: 
 * Phone: *optional*
 * GitHub username: 
-* Discord username: 
+* Discord username: *optional*
 * Availability: 

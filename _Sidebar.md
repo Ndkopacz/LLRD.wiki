@@ -14,8 +14,8 @@
 * [Sample Sprint](Sample-Sprint)
 
 ### Checklists
-* [Sprint Retrospective](Sprint-Retrospective)
 * [Pull Request Review](Pull-Request-Review)
+* [Sprint Retrospective](Sprint-Retrospective)
 
 ### Technologies
 * [Planning Software's](Planning-Software's)

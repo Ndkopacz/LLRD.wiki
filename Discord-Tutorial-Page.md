@@ -1,8 +1,10 @@
 # Discord Tutorial
 
+
+
 ## Text Channels
 
-We have a few text channels. How they will be used is as follows:
+We have a few text channels. You can see how the channel will be used on discord, but I will put it here as well. How they will be used is as follows:
 
 **Announcements**
 

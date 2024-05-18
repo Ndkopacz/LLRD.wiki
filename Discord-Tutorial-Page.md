@@ -1,6 +1,8 @@
 # Discord Tutorial
 
-
+## Best Practices
+* Use threads for responses and related topics.
+* If you need someone specific, mention them with ```@Their_Name``` Most people have notifications enabled for mentions so they will likely see it.
 
 ## Text Channels
 

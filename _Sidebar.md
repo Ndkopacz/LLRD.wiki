@@ -11,6 +11,7 @@
 * [Sprint 7](Sprint-7)
 * [Sprint 8](Sprint-8)
 * [Sprint 9](Sprint-9)
+* [Sample Sprint](Sample-Sprint)
 
 ### Reviews
 * [Inspection 1](Inspection-1)

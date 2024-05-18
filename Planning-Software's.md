@@ -5,3 +5,9 @@
 For our team, we use this technology to create our wiring diagrams for all electronic components. Specifically, our drone's main wiring diagram.
 
 [Draw.io Help](Draw.io_Help)
+
+## Fusion 360
+
+## Pikihawk - Flight controller and gyro
+
+## NVIDIA Jetson Orin 

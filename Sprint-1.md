@@ -5,8 +5,8 @@ Product Goal:
 Sprint Goal: 
 
 ## Definition of Done
-* The Increment release for v1.x was created as a GitHub Release and deployed on black-bottle under SPRINT.
-* The spring wiki document is updated with planned epics, scrums, metrics, review, retrospective, and design.
+* The incremental improvement of a drone and its features.
+* The wiki document is updated with planned epics, scrums, metrics, review, retrospective, and design.
 
 
 ## Planned Epics
@@ -14,7 +14,7 @@ Sprint Goal:
 
 ### Epic X
 *A description of the epic we will complete*
-* [Sample Epic](Sample-Epic)
+* [Design Page of Epic if needed](Sample-Epic)
 
 ## Metrics
 _These metrics from the burndown chart reflect what was planned at the start and what we completed by the end of the sprint._
@@ -22,6 +22,8 @@ _These metrics from the burndown chart reflect what was planned at the start and
 * Completed: epics - ?, story points - ?
 
 ## Review
+
+*A sprint review is specifically demonstrating the product and its new features to the stakeholder*
 
 **Epics completed**
 

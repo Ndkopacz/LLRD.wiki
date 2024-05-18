@@ -16,6 +16,7 @@
 * [Inspection 1](Inspection-1)
 
 ### Checklists
+* [Sprint Retrospective](Sprint-Retrospective)
 * [Pull Request Review](Pull-Request-Review)
 * [Review Checklist](Review-Checklist)
 

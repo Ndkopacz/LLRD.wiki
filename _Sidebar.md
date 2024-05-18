@@ -13,16 +13,13 @@
 * [Sprint 9](Sprint-9)
 * [Sample Sprint](Sample-Sprint)
 
-### Reviews
-* [Inspection 1](Inspection-1)
-
 ### Checklists
 * [Sprint Retrospective](Sprint-Retrospective)
 * [Pull Request Review](Pull-Request-Review)
-* [Review Checklist](Review-Checklist)
 
 ### Technologies
 * [Planning Software's](Planning-Software's)
+* [Team Communications](Team-Communications)
 
 ### Team
 * [Members](Members)

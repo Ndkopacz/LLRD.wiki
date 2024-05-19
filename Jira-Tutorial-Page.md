@@ -25,6 +25,7 @@ An Epic is a large body of work that can be broken down into multiple tasks. It 
 ### Tasks
 Tasks are exactly what you would expect. Why you create a task, there are a few things that you should make sure you fill out, those are ass follows.
 * Epic: Each task should be associated with an epic
+* Sprint: Include the sprint that the task is associated with (when relevant).
 * Story Points: Each task should have estimated story points upon creation. These can be changed later
 * Board: Tasks are usually created during Sprint Planning, so they typically go into the Sprint Backlog.
 * Description: What it will take to complete the task and other information that is important.

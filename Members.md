@@ -14,6 +14,9 @@ Say a little bit about yourself
 * Personal Email: *optional* 
 * School Email: 
 * Phone: *optional*
-* GitHub username: 
-* Discord username: *optional*
-* Availability: 
+
+## Dr. Sudeep Pasricha
+<img src="??"/><br>
+Dr. Pasricha is the supervising advisor for the LLR Drone project. For more information on him please visit his website.
+* [Affiliated Colorado State University Webpage](https://www.engr.colostate.edu/~sudeep/)
+* [Affiliated CSU ECE Webpage](https://www.engr.colostate.edu/ece/people/sudeep-pasricha/)

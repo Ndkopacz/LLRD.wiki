@@ -26,7 +26,7 @@ An Epic is a large body of work that can be broken down into multiple tasks. It 
 Tasks are exactly what you would expect. Why you create a task, there are a few things that you should make sure you fill out, those are ass follows.
 * Epic: Each task should be associated with an epic
 * Story Points: Each task should have estimated story points upon creation. These can be changed later
-* Location: Tasks are usually created during Sprint Planning, so they typically go into the Sprint Backlog.
+* Board: Tasks are usually created during Sprint Planning, so they typically go into the Sprint Backlog.
 * Description: What it will take to complete the task and other information that is important.
 * Assignee: This isn't important when you first create the task, but make sure you assign something to yourself when you move it to "In Progress"
 * Subtasks: very small parts of a task. Be warned, subtasks can not have story points. However you can assign subtasks to different people.
@@ -34,7 +34,7 @@ Tasks are exactly what you would expect. Why you create a task, there are a few 
 ### Story Points
 Story points are relative measurements of effort. In general, 1 story point is worth roughly 1-2 hours. Whenever you create a task you should include the estimated story points on the task. After you complete the task you can alter the story points to be more accurate. This will give you practice estimating work.
 
-### Locations
+### Boards
 **Project Backlog:**
 This is where tasks go if they are not in the current sprint. i.e. all epics that we are not working on at the moment.
 

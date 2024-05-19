@@ -1,5 +1,5 @@
 ## General
-There are multiple ways to create a task. The main difference between all of them is where you press the create task button, which looks like a ```+```. 
+There are multiple ways to create a task. The main difference between all of them is where you press the create task button, which looks like a ```+```. If you create a task through the timeline using the ```+``` next to a Epic, it will automatically assign the parent task
 
 ## Checklist
 When creating a task, make sure to do all of the following.

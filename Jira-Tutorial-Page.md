@@ -39,7 +39,7 @@ Story points are relative measurements of effort. In general, 1 story point is w
 This is where tasks go if they are not in the current sprint. i.e. all epics that we are not working on at the moment.
 
 **Sprint Backlog:**
-Tasks in the sprint backlog are ones that we intend to complete by the end of the sprint. When you create a task during sprint planning, it will go here. When you want to choose what to work on, you should move a task from "Sprint Backlog" to "In Progress", while also assigning it to yourslef.
+Tasks in the sprint backlog are ones that we intend to complete by the end of the sprint. When you create a task during sprint planning, it will go here. When you want to choose what to work on, you should move a task from "Sprint Backlog" to "In Progress", while also assigning it to yourself.
 
 **In Progress:**
 Tasks that you are actively working on. They should be assigned to whoever is completing them.

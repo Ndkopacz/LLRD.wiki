@@ -16,6 +16,7 @@
 ### Checklists
 * [Pull Request Review](Pull-Request-Review)
 * [Sprint Retrospective](Sprint-Retrospective)
+* [Jira Task Creation](Jira-Task-Creation)
 
 ### Technologies
 * [Planning Software's](Planning-Software's)

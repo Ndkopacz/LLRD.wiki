@@ -16,7 +16,7 @@ Say a little bit about yourself
 * Phone: *optional*
 
 ## Dr. Sudeep Pasricha
-<img src="??"/><br>
+<img src="https://github.com/Ndkopacz/LaunchLandRechargeDrone/blob/main/images/TeamMemberImages/Sudeep-Pasricha-2018-scaled-e1630015682511-244x300.jpg"/><br>
 Dr. Pasricha is the supervising advisor for the LLR Drone project. For more information on him please visit his website.
 * [Affiliated Colorado State University Webpage](https://www.engr.colostate.edu/~sudeep/)
 * [Affiliated CSU ECE Webpage](https://www.engr.colostate.edu/ece/people/sudeep-pasricha/)

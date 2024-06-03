@@ -1,4 +1,4 @@
-# Sample Sprint
+# Sprint 1
 
 Product Goal: Make a cool drone lol
 

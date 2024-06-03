@@ -14,7 +14,7 @@ Sprint Goal: Have the team get used to the basic technologies that we will be us
 
 ### Team Formation
 *A description of the epic we will complete*
-* [Design Page of Epic if needed](Sample-Epic)
+* [Drone Components](Drone-Components)
 
 ### Getting off the Ground
 *A description of the epic we will complete*

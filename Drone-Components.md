@@ -9,6 +9,7 @@
 
 ## Questions to be answered
 * What use case does lower C rated batteries have? Is it simply less expensive or is there a tradeoff that we can achieve by decreasing our C rating?
+* Can our payload form factor fit in a 250mm Drone? How about 300mm?
 
 ## General Considerations
 

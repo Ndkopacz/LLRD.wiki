@@ -4,6 +4,9 @@
 * 250mm drone frame (5" propellers) (Need to look into feasibility of this will all component sizes)
 * Flight time of at least 10 minutes
 
+## Potential configuration changes
+* Move to a 300mm drone with 6" propellers
+
 
 ## General Considerations
 

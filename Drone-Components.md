@@ -59,6 +59,8 @@
 * The specific thrust is calculated at 3.44 which is relatively low. How can this be improved? (note the hover rpm is 16,000 so maybe a different KV motor?)
 * Hover flight time is HORIBLE at 3.4 minutes. We can improve this by decreasing weight (doesn't have much of an effect), increasing battery capacity (only has marginal effect), what else?
 * What use does a lower C rating have (better efficiency, cost, etc.)? If We were to use a [3000mah 4s](https://www.amazon.com/HRB-3000Mah-Battery-Airplane-Traxxas/dp/B06XKNM73N/ref=asc_df_B06XKNM73N/?tag=hyprod-20&linkCode=df0&hvadid=693442482467&hvpos=&hvnetw=g&hvrand=18043911305226294180&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9028718&hvtargid=pla-569131669334&psc=1&mcid=ae8082e8869f3e7eae7878459643b8a6&gad_source=1) we would get 6.6 minutes of hover, which is still horrible!
+* Does everything connect together with the right protocols?
+* Can everything get power from something?
 
 
 ## Sample Build

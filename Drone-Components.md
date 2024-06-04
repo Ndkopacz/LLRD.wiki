@@ -33,7 +33,7 @@
 | [Prop ](https://www.racedayquads.com/collections/5-props/products/gemfan-hurricane-51433-durable-tri-blade-5-prop-4-pack-choose-your-color?variant=31387240988785)|   | 5x3.5x3 | 3 (sets of 4) | 0 | $9.48 |
 | [ESC ](https://shop.tmotor.com/products/fpv-drones-esc-f55a-proii-6s-4in1)| TMOTOR F55A Pro II | 55A per motor | 1 | 17g | $94 |
 | [Battery ](https://www.getfpv.com/tattu-r-line-version-4-0-1300mah-4s-130c-lipo-battery-xt60.html?utm_source=google&utm_medium=cpc&utm_campaign=DM+-+NB+-+PMax+-+Shop+-+No-index+-+SM+-+ALL+%7C+Full+Funnel&utm_content=pmax_x&utm_keyword=&utm_matchtype=&campaign_id=20799936859&network=x&device=c&gc_id=20799936859&gad_source=1&gclid=Cj0KCQjw0_WyBhDMARIsAL1Vz8sdecQG1O_kj1K12PLhWl90eK3XdZepIkWoytlapM3n5neg1yqSKd8aAlk1EALw_wcB)|   | 4s x 1300mah | 4 | 150g | $124 |  
-| Flight controller | Pixhawk mini 4 |  | 1  | 15g | $150 |
+| [Flight controller](https://www.getfpv.com/holybro-pixhawk-6c-mini-fc-module.html?utm_source=google&utm_medium=cpc&utm_campaign=DM+-+NB+-+PMax+-+Shop+-+No-index+-+SM+-+ALL+%7C+Full+Funnel&utm_content=pmax_x&utm_keyword=&utm_matchtype=&campaign_id=20799936859&network=x&device=c&gc_id=20799936859&gad_source=1&gclid=Cj0KCQjw0_WyBhDMARIsAL1Vz8slXMVSDxG_ZEAUCbVA476kilff_sdkQDCXRCbADfdZWXOCqfFm_YIaApYeEALw_wcB) | Pixhawk mini 4 |  | 1  | 15g | $220 |
 | [Compute Board ](https://www.amazon.com/seeed-studio-reComputer-J4012-Edge-Pre-Installed/dp/B0C88V4CB7/ref=sr_1_1?crid=16UODBEJBEN82&dib=eyJ2IjoiMSJ9.gKzvJIC7-V-u1guxuRbbk-4y7_QvvK_gkWaSPF6n_EzGjHj071QN20LucGBJIEps.hY3lYQQBDpOsxp1eK-cPqg0M8xZEhu-TJo4Ls1pCgnc&dib_tag=se&keywords=seeed%2Borin%2Bnx%2B16gb&qid=1717459631&s=electronics&sprefix=seeed%2Borin%2Bnx%2B16gb%2Celectronics%2C93&sr=1-1&th=1)| Orin NX  | 16Gb VRAM | 1 | 90g | $970 |
 | [Carrier Board](https://www.seeedstudio.com/A603-Carrier-Board-for-Jetson-Orin-NX-Nano-p-5635.html) | [Seeed Studio A603](https://files.seeedstudio.com/products/NVIDIA/A603-Carrier-Board-for-Jetsson-Orin-NX-Nano-Datasheet.pdf)   |  | 1  | 60g | $170 |
 | [Memory ](https://www.amazon.com/Silicon-Power-512GB-Gen3x4-SP512GBP34A60M28/dp/B07ZGJYLNL?th=1)|   | M.2 512gb | 1 | 0 | $40 |
@@ -42,7 +42,7 @@
 | [Drone Frame](https://www.amazon.com/Usmile-Carbon-Quadcopter-miniquad-Racing/dp/B00XNKQ8I2/ref=asc_df_B00XNKQ8I2/?tag=hyprod-20&linkCode=df0&hvadid=693442482467&hvpos=&hvnetw=g&hvrand=12736561824844415866&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9028718&hvtargid=pla-666698929634&psc=1&mcid=fd025fb4a48d30aca515ccdbacdd7a37&gad_source=1) |   |   | 1 | 263g | $20 | 
 
 ### Metrics
-* Estimated Price: $1,718
+* Estimated Price: $1,788
 * Total Weight: 743g (3d printed 1,130g)
 * Thrust to Weight Ratio (TWR): 3.1
 * Hover Flight time: 3.4 minutes

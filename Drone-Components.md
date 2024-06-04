@@ -1,4 +1,4 @@
-# Drone Components
+# Objectives and Considerations
 
 ## Goals
 * 250mm drone frame (5" propellers) (Need to look into feasibility of this will all component sizes)
@@ -15,6 +15,7 @@
 
 **Flight Controller** May need to be changed from a Pixhawk to ??? (<-- can't remember what Adam and Dan said)
 
+# Builds
 ## Build 1
 ### Table
 | Type | Component | Characteristics | Number Needed | Weight | Total Price |

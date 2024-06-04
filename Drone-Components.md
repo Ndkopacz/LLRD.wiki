@@ -1,5 +1,35 @@
-## Drone Components (per drone)
+# Drone Components
 
-| Component | Description | Number Needed | Price |
-|------------|----------------|---------------|----------|
-| Orin NX | Compute Board | 1 | $??.?? |
+## General Considerations
+
+**3D printed body:** Carbon fiber bodies are extremely light (somewhere between 150g-250g). Clearly, a 3d printed body will be much heavier than this. To account for the difference, we will assume that the 3d printed drone frame is 600g and do all calculations with that number in mind.
+
+**Additional Components:** There are other components as well that we are not accounting for (things such as wires, connectors, capacitors, etc.). For these we will add an additional 50g to the drone as a safety number.
+
+## Build 1
+### Table
+| Type | Component | Characteristics | Number Needed | Weight | Total Price |
+|------------|------|----------------|---------------|----------|-----------|
+| [Motor ](https://www.getfpv.com/t-motor-f40-pro-v-motor-1950kv-2150kv.html?vid=17095&utm_source=google&utm_medium=cpc&utm_campaign=DM+-+NB+-+PMax+-+Shop+-+No-index+-+SM+-+ALL+%7C+Full+Funnel&utm_content=pmax_x&utm_keyword=&utm_matchtype=&campaign_id=20799936859&network=x&device=c&gc_id=20799936859&gad_source=1&gclid=Cj0KCQjw0_WyBhDMARIsAL1Vz8uDcsFsOdYCUZE3_dmBCra-Nn05dTaDAfjD9qKDz-wstIhXci_7o5EaAhIlEALw_wcB)| T-motor F40 Pro V | 2150 KV | 4 | 35g x 4 | $108 |
+| [Prop ](https://www.racedayquads.com/collections/5-props/products/gemfan-hurricane-51433-durable-tri-blade-5-prop-4-pack-choose-your-color?variant=31387240988785)|   | 5x3.5x3 | 3 (sets of 4) | 0 | $9.48 |
+| [ESC ](https://shop.tmotor.com/products/fpv-drones-esc-f55a-proii-6s-4in1)| TMOTOR F55A Pro II | 55A per motor | 1 | 17g | $94 |
+| [Battery ](https://www.getfpv.com/tattu-r-line-version-4-0-1300mah-4s-130c-lipo-battery-xt60.html?utm_source=google&utm_medium=cpc&utm_campaign=DM+-+NB+-+PMax+-+Shop+-+No-index+-+SM+-+ALL+%7C+Full+Funnel&utm_content=pmax_x&utm_keyword=&utm_matchtype=&campaign_id=20799936859&network=x&device=c&gc_id=20799936859&gad_source=1&gclid=Cj0KCQjw0_WyBhDMARIsAL1Vz8sdecQG1O_kj1K12PLhWl90eK3XdZepIkWoytlapM3n5neg1yqSKd8aAlk1EALw_wcB)|   | 4s x 1300mah | 4 | 150g | $124 |  
+| Flight controller | Pixhawk mini 4 |  | 1  | 15g | $150 |
+| [Compute Board ](https://www.amazon.com/seeed-studio-reComputer-J4012-Edge-Pre-Installed/dp/B0C88V4CB7/ref=sr_1_1?crid=16UODBEJBEN82&dib=eyJ2IjoiMSJ9.gKzvJIC7-V-u1guxuRbbk-4y7_QvvK_gkWaSPF6n_EzGjHj071QN20LucGBJIEps.hY3lYQQBDpOsxp1eK-cPqg0M8xZEhu-TJo4Ls1pCgnc&dib_tag=se&keywords=seeed%2Borin%2Bnx%2B16gb&qid=1717459631&s=electronics&sprefix=seeed%2Borin%2Bnx%2B16gb%2Celectronics%2C93&sr=1-1&th=1)| Orin NX  | 16Gb VRAM | 1 | 90g | $970 |
+| [Carrier Board](https://www.seeedstudio.com/A603-Carrier-Board-for-Jetson-Orin-NX-Nano-p-5635.html) |   |  | 1  | 60g | $170 |
+| [Memory ](https://www.amazon.com/Silicon-Power-512GB-Gen3x4-SP512GBP34A60M28/dp/B07ZGJYLNL?th=1)|   | M.2 512gb | 1 | 0 | $40 |
+| [RX ](https://www.amazon.com/GoolRC-Flysky-Receiver-Compatible-Transmitter/dp/B0972VG87Q/ref=asc_df_B0972VG87Q/?tag=hyprod-20&linkCode=df0&hvadid=693466029080&hvpos=&hvnetw=g&hvrand=8198156538783521241&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9028718&hvtargid=pla-1967438403763&psc=1&mcid=0df0a8383f613147845b04bbef224f50&gad_source=1)| FS-X6b |   | 1 | 5g | $17 |
+| [Camera](https://www.amazon.com/Raspberry-Pi-Camera-Module-Megapixel/dp/B01ER2SKFS/ref=asc_df_B01ER2SKFS/?tag=hyprod-20&linkCode=df0&hvadid=693442483832&hvpos=&hvnetw=g&hvrand=7382001245067723746&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9028718&hvtargid=pla-406302832745&mcid=1c0db9ab216a37e28ac534e388ccd216&gad_source=1&th=1)| Pi cam | CSI-2 | 1 | 3g | $15
+| [Drone Frame](https://www.amazon.com/Usmile-Carbon-Quadcopter-miniquad-Racing/dp/B00XNKQ8I2/ref=asc_df_B00XNKQ8I2/?tag=hyprod-20&linkCode=df0&hvadid=693442482467&hvpos=&hvnetw=g&hvrand=12736561824844415866&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9028718&hvtargid=pla-666698929634&psc=1&mcid=fd025fb4a48d30aca515ccdbacdd7a37&gad_source=1) |   |   | 1 | 263g | $20 | 
+
+Total Weight: 743g (3d printed 1,130g)
+
+Estimated Price: $1,718
+
+### Considerations
+
+
+## Sample Build
+| Type | Component | Characteristics | Number Needed | Price |
+|------------|----------------|---------------|----------|-----------|
+| | | | | |

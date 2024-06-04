@@ -13,12 +13,11 @@ Sprint Goal: Have the team get used to the basic technologies that we will be us
 *Short paragraph about what epics will we try to complete this sprint?*
 
 ### Team Formation
-*A description of the epic we will complete*
-* [Drone Components](Drone-Components)
+In team formation, the team will create basic tasks to get used to the technologies that they will be using during the year. These include things such as GitHub PRs, Jira tasks, and Discord general communications.
 
 ### Getting off the Ground
-*A description of the epic we will complete*
-* [Design Page of Epic if needed](Sample-Epic)
+This epic is all about getting the first drone into the air. Parts will need to be selected with future iterations in mind. They will need to be ordered, and then assembled to create the first deliverable of the year: a functional drone.
+* [Drone Components](Drone-Components)
 
 ## Metrics
 _These metrics from the burndown chart reflect what was planned at the start and what we completed by the end of the sprint._
@@ -44,4 +43,4 @@ Complete a new entry for each scrum. Enter the individual task numbers from GitH
 
 |    weekday    |    mm/dd      | Member initials| Tasks Completed | Tasks in progress | Impediments |
 | ------------- | ------------- | ---------------| --------------- | ---------------- | ------------- |
-|   |   |   |   |   |   |
+| Saturday | 06/01  | NK, JM, MA  |   | Drone part ordering, Fusion 360 research, GitHub exploration  | None  |

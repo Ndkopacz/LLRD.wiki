@@ -26,7 +26,7 @@
 **Payload:** The payload on this drone only weights 150g, however, due to the body being 3d printed the drone will need to have additional payload weight available for body design. Noting that a 300mm drone usually can carry a payload of 600 grams, it may be best to aim for this form factor.
 
 # Builds
-## Build 1
+## Build 1 - Learning the Basics
 ### Table
 | Type | Component | Characteristics | Number Needed | Weight | Total Price |
 |------------|------|----------------|---------------|----------|-----------|

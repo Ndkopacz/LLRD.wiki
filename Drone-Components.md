@@ -30,6 +30,7 @@ Estimated Price: $1,718
 * The Pi Cam has no protective cover for the lense
 * The Pi cam need 3.3V which the A603 will provide through the MIPI-CSI port
 * The A603 requires a voltage from 9-20V while a 4S will provide 12.8V-16.8V and a 3S would provide 9.6V-12.6V. So either a 3S or 4S will work.
+* Battery power will need to be split between the ECS and the Carrier Board
 
 ### Questions
 * Can the RX be fed into the Compute board and then forwarded to the pixhawk (that way the compute board can override controls)? Or is there a way to connect the RX to the pixhawk, send that data to the compute board, then send it back to the pixhawk for override?

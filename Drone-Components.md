@@ -11,6 +11,7 @@
 * What use case does lower C rated batteries have? Is it simply less expensive or is there a tradeoff that we can achieve by decreasing our C rating?
 * Can our payload form factor fit in a 250mm Drone? How about 300mm?
 * How light can our drone body be? (After sprint 2 we may need to redesign size)
+* What kind of KV should we be aiming for? We aren't racing, we are barely hovering. Camera drones are around 1200KV while Racing drones are 2500KV. Maybe shoot for 1300-1600 to balance extra payload weight?
 
 ## General Considerations
 

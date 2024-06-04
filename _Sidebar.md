@@ -24,6 +24,7 @@
 ### Technologies
 * [Planning Software's](Planning-Software's)
 * [Team Communications](Team-Communications)
+* [Additional Technologies](Additional-Technologies)
 
 ### Team
 * [Members](Members)

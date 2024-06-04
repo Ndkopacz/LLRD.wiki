@@ -16,7 +16,7 @@
 | [Battery ](https://www.getfpv.com/tattu-r-line-version-4-0-1300mah-4s-130c-lipo-battery-xt60.html?utm_source=google&utm_medium=cpc&utm_campaign=DM+-+NB+-+PMax+-+Shop+-+No-index+-+SM+-+ALL+%7C+Full+Funnel&utm_content=pmax_x&utm_keyword=&utm_matchtype=&campaign_id=20799936859&network=x&device=c&gc_id=20799936859&gad_source=1&gclid=Cj0KCQjw0_WyBhDMARIsAL1Vz8sdecQG1O_kj1K12PLhWl90eK3XdZepIkWoytlapM3n5neg1yqSKd8aAlk1EALw_wcB)|   | 4s x 1300mah | 4 | 150g | $124 |  
 | Flight controller | Pixhawk mini 4 |  | 1  | 15g | $150 |
 | [Compute Board ](https://www.amazon.com/seeed-studio-reComputer-J4012-Edge-Pre-Installed/dp/B0C88V4CB7/ref=sr_1_1?crid=16UODBEJBEN82&dib=eyJ2IjoiMSJ9.gKzvJIC7-V-u1guxuRbbk-4y7_QvvK_gkWaSPF6n_EzGjHj071QN20LucGBJIEps.hY3lYQQBDpOsxp1eK-cPqg0M8xZEhu-TJo4Ls1pCgnc&dib_tag=se&keywords=seeed%2Borin%2Bnx%2B16gb&qid=1717459631&s=electronics&sprefix=seeed%2Borin%2Bnx%2B16gb%2Celectronics%2C93&sr=1-1&th=1)| Orin NX  | 16Gb VRAM | 1 | 90g | $970 |
-| [Carrier Board](https://www.seeedstudio.com/A603-Carrier-Board-for-Jetson-Orin-NX-Nano-p-5635.html) |   |  | 1  | 60g | $170 |
+| [Carrier Board](https://www.seeedstudio.com/A603-Carrier-Board-for-Jetson-Orin-NX-Nano-p-5635.html) | [Seeed Studio A603](https://files.seeedstudio.com/products/NVIDIA/A603-Carrier-Board-for-Jetsson-Orin-NX-Nano-Datasheet.pdf)   |  | 1  | 60g | $170 |
 | [Memory ](https://www.amazon.com/Silicon-Power-512GB-Gen3x4-SP512GBP34A60M28/dp/B07ZGJYLNL?th=1)|   | M.2 512gb | 1 | 0 | $40 |
 | [RX ](https://www.amazon.com/GoolRC-Flysky-Receiver-Compatible-Transmitter/dp/B0972VG87Q/ref=asc_df_B0972VG87Q/?tag=hyprod-20&linkCode=df0&hvadid=693466029080&hvpos=&hvnetw=g&hvrand=8198156538783521241&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9028718&hvtargid=pla-1967438403763&psc=1&mcid=0df0a8383f613147845b04bbef224f50&gad_source=1)| FS-X6b |   | 1 | 5g | $17 |
 | [Camera](https://www.amazon.com/Raspberry-Pi-Camera-Module-Megapixel/dp/B01ER2SKFS/ref=asc_df_B01ER2SKFS/?tag=hyprod-20&linkCode=df0&hvadid=693442483832&hvpos=&hvnetw=g&hvrand=7382001245067723746&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9028718&hvtargid=pla-406302832745&mcid=1c0db9ab216a37e28ac534e388ccd216&gad_source=1&th=1)| Pi cam | CSI-2 | 1 | 3g | $15
@@ -27,9 +27,15 @@ Total Weight: 743g (3d printed 1,130g)
 Estimated Price: $1,718
 
 ### Considerations
+* The Pi Cam has no protective cover for the lense
+* The Pi cam need 3.3V which the A603 will provide through the MIPI-CSI port
+* The A603 requires a voltage from 9-20V while a 4S will provide 12.8V-16.8V and a 3S would provide 9.6V-12.6V. So either a 3S or 4S will work.
+
+### Questions
+* Can the RX be fed into the Compute board and then forwarded to the pixhawk (that way the compute board can override controls)? Or is there a way to connect the RX to the pixhawk, send that data to the compute board, then send it back to the pixhawk for override?
 
 
 ## Sample Build
-| Type | Component | Characteristics | Number Needed | Price |
-|------------|----------------|---------------|----------|-----------|
-| | | | | |
+| Type | Component | Characteristics | Number Needed | Weight | Total Price |
+|------------|------|----------------|---------------|----------|-----------|
+| | | | | | |

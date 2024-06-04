@@ -2,7 +2,7 @@
 
 ## Goals
 * 250mm drone frame (5" propellers) (Need to look into feasibility of this will all component sizes)
-* Flight time of at least 10 minutes
+* Flight time of at least 10 minutes (enough to do a task and return to charge)
 
 ## Potential configuration changes
 * Move to a 300mm drone with 6" propellers to fit compute board (still may not be big enough for battery size)

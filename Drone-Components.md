@@ -22,18 +22,23 @@
 | [Camera](https://www.amazon.com/Raspberry-Pi-Camera-Module-Megapixel/dp/B01ER2SKFS/ref=asc_df_B01ER2SKFS/?tag=hyprod-20&linkCode=df0&hvadid=693442483832&hvpos=&hvnetw=g&hvrand=7382001245067723746&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9028718&hvtargid=pla-406302832745&mcid=1c0db9ab216a37e28ac534e388ccd216&gad_source=1&th=1)| Pi cam | CSI-2 | 1 | 3g | $15
 | [Drone Frame](https://www.amazon.com/Usmile-Carbon-Quadcopter-miniquad-Racing/dp/B00XNKQ8I2/ref=asc_df_B00XNKQ8I2/?tag=hyprod-20&linkCode=df0&hvadid=693442482467&hvpos=&hvnetw=g&hvrand=12736561824844415866&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9028718&hvtargid=pla-666698929634&psc=1&mcid=fd025fb4a48d30aca515ccdbacdd7a37&gad_source=1) |   |   | 1 | 263g | $20 | 
 
-Total Weight: 743g (3d printed 1,130g)
+### Metrics
+* Estimated Price: $1,718
+* Total Weight: 743g (3d printed 1,130g)
+* Thrust to Weight Ratio (TWR): 3.1
+* Hover Flight time: 3.4 minutes
 
-Estimated Price: $1,718
 
 ### Considerations
-* The Pi Cam has no protective cover for the lense
+* The Pi Cam has no protective cover for the lens
 * The Pi cam need 3.3V which the A603 will provide through the MIPI-CSI port
 * The A603 requires a voltage from 9-20V while a 4S will provide 12.8V-16.8V and a 3S would provide 9.6V-12.6V. So either a 3S or 4S will work.
 * Battery power will need to be split between the ECS and the Carrier Board
 
 ### Questions
 * Can the RX be fed into the Compute board and then forwarded to the pixhawk (that way the compute board can override controls)? Or is there a way to connect the RX to the pixhawk, send that data to the compute board, then send it back to the pixhawk for override?
+* The specific thrust is calculated at 3.44 which is relatively low. How can this be improved? (note the hover rpm is 16,000 so maybe a different KV motor?)
+* Hover flight time is HORIBLE at 3.4 minutes. We can improve this by decreasing weight (doesn't have much of an effect), increasing battery capacity (only has marginal effect), what else?
 
 
 ## Sample Build

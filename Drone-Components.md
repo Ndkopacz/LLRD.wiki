@@ -1,5 +1,10 @@
 # Drone Components
 
+## Goals
+* 250mm drone frame (5" propellers) (Need to look into feasibility of this will all component sizes)
+* Flight time of at least 10 minutes
+
+
 ## General Considerations
 
 **3D printed body:** Carbon fiber bodies are extremely light (somewhere between 150g-250g). Clearly, a 3d printed body will be much heavier than this. To account for the difference, we will assume that the 3d printed drone frame is 600g and do all calculations with that number in mind.
@@ -7,6 +12,8 @@
 **Additional Components:** There are other components as well that we are not accounting for (things such as wires, connectors, capacitors, etc.). For these we will add an additional 50g to the drone as a safety number.
 
 **All component power draw:** Hover time is calculated with only the motor draw, not the compute board
+
+**Flight Controller** May need to be changed from a Pixhawk to ??? (<-- can't remember what Adam and Dan said)
 
 ## Build 1
 ### Table

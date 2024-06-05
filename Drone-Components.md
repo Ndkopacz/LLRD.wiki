@@ -65,7 +65,27 @@
 * Can everything get power from something?
 
 
-## Sample Build
+## Build 2
+### Considerations
+* Move to a 300mm frame to fit all components
+* Change props to 6" to fit frame, pitch of 3-4 for higher efficiency (low lift), and bi-prop for higher efficiency
+* Motor KV1300-KV1500 should fit the size and use case better
+* Use 4S battery with mAh that shoots for 10 minutes, C rating should be safe, but doesn't need to be extremely high
+* MAVLink commands will probably be what we use to communicate from the Compute board to the FCU (can send position commands, velocity commands, or motor speed commands which depends on the **abilities of the FCU**). Therefor, the FCU must be capable of MAVLink (Betaflight does not support it).
+* Assume 3d printed drone body is 600g (hopefully our design can be much better than this)
+* Hover duration is calculated with purely motor draw, not compute board draw
+* All components should be getting power from somewhere (camera -> compute board, ESC -> battery, FCU -> ESC, RX -> FCU, ?missing any?)
+* 
+
+
+### Questions
+* How is positioning and control data sent from the FCU to the compute board?
+   * MAVLink commands: position, velocity, or motor speed
+* Which remote/receiver should we use? We currently have a flysky remote, but the receiver may not be small enough. Should look into other remotes and [receivers](https://www.google.com/search?q=happymodel+2.4ghz+ep1&rlz=1C1RXQR_enUS975US975&oq=happymodel+2.4ghz+ep1&gs_lcrp=EgZjaHJvbWUyCQgAEEUYORiABDIMCAEQABgUGIcCGIAEMg0IAhAAGIYDGIAEGIoFMg0IAxAAGIYDGIAEGIoFMgoIBBAAGIAEGKIEMgoIBRAAGIAEGKIEMgoIBhAAGIAEGKIEMgoIBxAAGIAEGKIEMgoICBAAGIAEGKIE0gEINDkzNGowajeoAgCwAgA&sourceid=chrome&ie=UTF-8)
+* Does the carrier board need a voltage regulator or does it have one on board?
+
+
+### Table
 | Type | Component | Characteristics | Number Needed | Weight | Total Price |
 |------------|------|----------------|---------------|----------|-----------|
 | | | | | | |

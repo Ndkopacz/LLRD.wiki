@@ -26,6 +26,9 @@
 * [Team Communications](Team-Communications)
 * [Additional Technologies](Additional-Technologies)
 
+### Resources
+* [Relevant Papers](Relevant-papers)
+
 ### Team
 * [Members](Members)
 * [Working Preferences](Working-Preferences)

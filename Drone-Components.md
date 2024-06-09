@@ -101,4 +101,4 @@
 | [Compute Board](https://www.amazon.com/onboard-Robotics-Machine-Learning-Version/dp/B0B8DMPWJL/ref=sr_1_3?crid=20QVFBVBC3RPQ&dib=eyJ2IjoiMSJ9.2w1QXGUoOg3Pp9uH7gn3aXq6K2EXfXQthQL31bAe9_VsQ_wzXqpp29Jpf10rZZHt8XVjt0QQTbDOQ1MLN8pyKsqQI3zizuMj4_OBulrrigSznQPt_aD3sadO0DgAB0xMHKf7G3h8Xn8pniBlvyfze4cGDxjw-DQD9t9hfCeTXA1OsqL0WoJ7yXMlrCpuEqbEcLvIstZVro7MCGhlCCP24QvC34UVSXX2Kex9_z594qwS4l5BFjliM6NQaNAVCGCjpApKGQPTtS3Q6oI7snWNg4_qyLxqJJO3paHdnVQ2M54.o31uCSKHkwUJFA9Q9kX4AJ0Uw_EMoQzd4AEfX-IgtQs&dib_tag=se&keywords=jetson+nano&qid=1717955001&s=electronics&sprefix=jetson+nano%2Celectronics%2C130&sr=1-3)| Jetson Nano  | 4GB ram | 1 | 90g | $250 | Yellow |
 
 ### Stats
-<img src="https://github.com/Ndkopacz/LaunchLandRechargeDrone/blob/main/images/droneBuilds/Drone_Build_2_stats.png"/><br>
+<img src="https://github.com/Ndkopacz/LaunchLandRechargeDrone/blob/main/images/droneBuilds/Drone_Build_2_Stats.png"/><br>

@@ -102,3 +102,7 @@
 
 ### Stats
 <img src="https://github.com/Ndkopacz/LaunchLandRechargeDrone/blob/main/images/droneBuilds/Drone_Build_2_Stats.png"/><br>
+* Frame weight 200, Battery 1300mAh - 7.7 minutes of flight time
+* Frame weight 500, Battery 1300mAh - 4.1 minutes of flight time
+* Frame weight 200, Battery 1800mAh - 10.6 minutes of flight time
+* Frame weight 500, Battery 1800mAh - 5.7 minutes of flight time

@@ -54,3 +54,4 @@ Image made with the components listed above (frame weight of 200g and 1300mAh)
    * Note: lower C rating has negligible effect on size.
    * Slimness of battery significantly decreases with increased mAh (if battery hidden in frame this may not be acceptable
 * Change the ESC to something smaller? Need to ensure compatibility with PixHawk
+* [Propeller](https://www.amazon.com/dp/B0CX1PH2X3/ref=sspa_dk_detail_6?pd_rd_i=B0CX1PH2X3&pd_rd_w=JgO6w&content-id=amzn1.sym.f734d1a2-0bf9-4a26-ad34-2e1b969a5a75&pf_rd_p=f734d1a2-0bf9-4a26-ad34-2e1b969a5a75&pf_rd_r=429CXJDCMEVYQB2CY0JH&pd_rd_wg=btfOR&pd_rd_r=5937d8f0-edb9-4524-8aa4-28f5da5f8d20&s=toys-and-games&sp_csd=d2lkZ2V0TmFtZT1zcF9kZXRhaWw&th=1) change for easy of shipping

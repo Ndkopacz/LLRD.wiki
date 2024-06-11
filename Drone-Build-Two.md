@@ -49,6 +49,8 @@ Image made with the components listed above (frame weight of 200g and 1300mAh)
 
 ### Potential Changes
 * Ensure that the Jetson Nano will work with this carrier board
-* Potential battery increase for better flight time
 * The [FS-mini](https://shop.flysky-cn.com/products/fs-minizrf3) is a smaller RX that we can use to save space ($30 price increase)
-* Move to 1800mAh battery for increase hover time (at the cost of size/weight)
+* Move to [1550mAh](https://www.getfpv.com/tattu-r-line-version-4-0-1550mah-4s-130c-lipo-battery-xt60.html) or [1800mAh](https://www.getfpv.com/tattu-r-line-version-3-0-1800mah-4s-120c-lipo-battery.html) battery for increase hover time (at the cost of size/weight)
+   * Note: lower C rating has negligible effect on size.
+   * Slimness of battery significantly decreases with increased mAh (if battery hidden in frame this may not be acceptable
+* Change the ESC to something smaller? Need to ensure compatibility with PixHawk

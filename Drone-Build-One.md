@@ -2,9 +2,6 @@
 * 250mm drone frame (5" propellers) (Need to look into feasibility of this will all component sizes)
 * Flight time of at least 10 minutes (enough to do a task and return to charge)
 
-## Potential configuration changes
-* Move to a 300mm drone with 6" propellers to fit compute board (still may not be big enough for battery size)
-
 ## Questions to be answered
 * What use case does lower C rated batteries have? Is it simply less expensive or is there a tradeoff that we can achieve by decreasing our C rating?
 * Can our payload form factor fit in a 250mm Drone? How about 300mm?

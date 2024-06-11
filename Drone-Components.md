@@ -15,7 +15,6 @@
 * 300mm drone for components spacing
 * 6" 2 bladed propellers and 1,500KV motors for more efficient flight
 * Switch to Jetson Nano compute board for reduction of cost during development (drop in NX when more compute power is needed)
-*
 ### Metrics
 * Estimate Price: $1,018
 * Total Weight: 631g (931g 3d printed)

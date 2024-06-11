@@ -4,7 +4,7 @@
 * Motor KV1300-KV1500 should fit the size and use case better
 * Use 4S battery with mAh that shoots for 10 minutes, C rating should be safe, but doesn't need to be extremely high
 * MAVLink commands will probably be what we use to communicate from the Compute board to the FCU (can send position commands, velocity commands, or motor speed commands which depends on the **abilities of the FCU**). Therefor, the FCU must be capable of MAVLink (Betaflight does not support it).
-* Assume 3d printed drone body is 600g (hopefully our design can be much better than this)
+* Assume 3d printed drone body is 500g (hopefully our design can be much better than this)
 * Hover duration is calculated with purely motor draw, not compute board draw
 * All components should be getting power from somewhere (camera -> compute board, ESC -> battery, FCU -> ESC, RX -> FCU, ?missing any?)
 * Switch to the Jetson Nano for development during first year. When we outgrow our compute we can move to the Orin NX

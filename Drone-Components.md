@@ -21,3 +21,12 @@
 * Hover Flight Time: 7.7 minutes
 ### Considerations
 * Drone body design is very important for the flight time. Upper limit of drone body weight is 500g, but we should aim for 350g.
+
+
+## [Drone Build Three](Drone-Build-Three)
+### Design Decisions
+* Move to a Raspberry Pi 5 8Gb for significant cost reduction (ability to extend to Orin NX in 6 months)
+
+### Metrics
+
+### Considerations

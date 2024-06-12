@@ -26,6 +26,9 @@
 |------------|------|----------------|---------------|----------|-----------|---------|-----|
 | [Battery Charger](https://www.amazon.com/Battery-Charger-Hiyiton-Discharger-Connectors/dp/B096LWLD39/ref=asc_df_B096LWLD39/?tag=hyprod-20&linkCode=df0&hvadid=693308331094&hvpos=&hvnetw=g&hvrand=15087505139460719410&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=1014437&hvtargid=pla-1390756798697&psc=1&mcid=a5e81021f4de379a96b50174287688a5&gad_source=1) | Unknown | 1-6s lipo | 2 | 0g | $40 | $80 | Green |
 | [Battery Charging Bag](https://www.amazon.com/Fireproof-Battery-Drone-Storage-Silver/dp/B07KW1HPQN/ref=asc_df_B07KW1HPQN/?tag=hyprod-20&linkCode=df0&hvadid=693128046683&hvpos=&hvnetw=g&hvrand=7891114520837266891&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=1014437&hvtargid=pla-733300512237&mcid=d37aed89ba563956b276d41343af130d&gad_source=1&th=1) | Unknown | 180mm x 130mm | 2 | 0g | $8 | $16 | Green |
+| [DC-DC Buck](https://www.getfpv.com/pololu-5v-5-5a-step-down-voltage-regulator.html?utm_source=google&utm_medium=cpc&utm_campaign=DM+-+NB+-+PMax+-+Shop+-+No-index+-+SM+-+ALL+%7C+Full+Funnel&utm_content=pmax_x&utm_keyword=&utm_matchtype=&campaign_id=20799936859&network=x&device=c&gc_id=20799936859&gad_source=1&gclid=CjwKCAjw65-zBhBkEiwAjrqRMA2WexqpKYuCGw2gG4w50LxahEzAX6ba_oFG7h38jQ3zhUDBzXvD8xoCgeYQAvD_BwE) | Pololu | 50-5.5V -> 5V, 5.5A max | 3 | ?g | $25 | $75 | Yellow |
+| [Power Module](https://www.getfpv.com/holybro-pixhawk-pm02-v3-12s-power-module.html?utm_source=google&utm_medium=cpc&utm_campaign=DM+-+NB+-+PMax+-+Shop+-+SM+-+ALL+%7C+Full+Funnel&utm_content=pmax_x&utm_keyword=&utm_matchtype=&campaign_id=17881616054&network=x&device=c&gc_id=17881616054&gad_source=1&gclid=CjwKCAjw65-zBhBkEiwAjrqRMJDgIvDeNxMGjnQLw6h3CMYZhhQBeukiDCBmMEA95NUQcURc1hVWrRoCnyEQAvD_BwE) | | 7-51V -> 5.2V, 3A max | 3 | 20g | $19 | 57 | Yellow |
+
 
 
 ## Metrics
@@ -33,7 +36,10 @@
 
 * Estimated Price Per Drone: $687
 * Total Weight: 576g (876g with printed body)
-* Hover Flight Time: 9.9 minutes
+* Hover Flight Time: 11.8 minutes (200g body weight) and 5.9 minutes (500g body weight)
 
 ## Potential Changes
 * The Pi will likely only be able to run the April Tag computation (though we will have additional headroom). For more advanced navigation and object avoidance we will need to move to the Orin NX. This will likely happen around December
+
+## Considerations
+* The Pi and FCU can be connected either through a UART to USB converter, OR the UART can be directly connect to raspberry pi gpio pins

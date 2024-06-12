@@ -29,7 +29,7 @@
 
 
 ## Metrics
-<img src="https://github.com/Ndkopacz/LaunchLandRechargeDrone/blob/main/images/droneBuilds/Drone_Build_3_Stats.png"/><br>
+<img src="https://github.com/Ndkopacz/LaunchLandRechargeDrone/blob/main/images/droneBuilds/Drone_Build_3_Stat.png"/><br>
 
 * Estimated Price Per Drone: $687
 * Total Weight: 576g (876g with printed body)

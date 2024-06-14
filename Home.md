@@ -1,4 +1,4 @@
-<img src="https://github.com/Ndkopacz/LaunchLandRechargeDrone/blob/main/images/TeamImages/drone_team_image.png"/><br>
+<img src="https://github.com/Ndkopacz/LaunchLandRechargeDrone/blob/main/images/TeamImages/drone_team_image_3.png"/><br>
 
 ## Mission Statement
 

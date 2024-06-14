@@ -10,8 +10,6 @@ Sprint Goal: Have the team get used to the basic technologies that we will be us
 
 
 ## Planned Epics
-*Short paragraph about what epics will we try to complete this sprint?*
-
 ### Team Formation
 In team formation, the team will create basic tasks to get used to the technologies that they will be using during the year. These include things such as GitHub PRs, Jira tasks, and Discord general communications.
 

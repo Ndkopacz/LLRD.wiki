@@ -26,7 +26,10 @@
 ## [Drone Build Three](Drone-Build-Three)
 ### Design Decisions
 * Move to a Raspberry Pi 5 8Gb for significant cost reduction (ability to extend to Orin NX in 6 months)
-
+* Move to 1550 mAh battery for improved flight time
 ### Metrics
-
+* Estimated Price Per Drone: $719
+* Total Weight: 576g (876g with printed body)
+* Hover Flight Time: 11.8 minutes (200g body weight) and 5.9 minutes (500g body weight)
 ### Considerations
+* Moving to a Pi enables the building of two drones and the reduction of cost of crashes. When we are ready, we will upgrade to the Orin NX

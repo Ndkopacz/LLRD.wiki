@@ -1,6 +1,7 @@
 # Additional Technologies
 
-## Pixhawk
+## [Pixhawk](Pixhawk)
+Pixhawk is a versatile and advanced open-source flight controller designed for unmanned aerial vehicles (UAVs) and other autonomous systems. Renowned for its robustness and reliability, Pixhawk supports multiple vehicle types, including multi-rotors, fixed-wing aircraft, and ground vehicles. Equipped with state-of-the-art sensors and a powerful ARM microcontroller, it provides precise flight control and stability. Pixhawk's modular architecture and open-source firmware make it highly customizable, allowing developers to tailor its functionalities to specific project requirements. It supports a variety of communication protocols such as MAVLink, enabling seamless integration with additional components like GPS modules, telemetry radios, and ground station software for comprehensive mission planning and real-time monitoring.
 
 
 ## Orin

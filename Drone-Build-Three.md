@@ -52,6 +52,7 @@
 
 ## Parts Ordering:
 * GetFPV: 1001285474
+    * 
 * SpeedyBee: 20208156
 * Amazon:
 * Drone Vision: 

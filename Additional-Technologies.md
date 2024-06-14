@@ -4,7 +4,8 @@
 Pixhawk is a versatile and advanced open-source flight controller designed for unmanned aerial vehicles (UAVs) and other autonomous systems. Renowned for its robustness and reliability, Pixhawk supports multiple vehicle types, including multi-rotors, fixed-wing aircraft, and ground vehicles. Equipped with state-of-the-art sensors and a powerful ARM microcontroller, it provides precise flight control and stability. Pixhawk's modular architecture and open-source firmware make it highly customizable, allowing developers to tailor its functionalities to specific project requirements. It supports a variety of communication protocols such as MAVLink, enabling seamless integration with additional components like GPS modules, telemetry radios, and ground station software for comprehensive mission planning and real-time monitoring.
 
 
-## Orin
+## [Orin NX](Orin-NX)
+The NVIDIA Jetson Orin NX is a compact yet powerful AI computing module designed to bring next-level AI capabilities to edge devices. This module is part of NVIDIA's Jetson family, renowned for pushing the boundaries in AI performance with low power consumption. The Orin NX integrates multiple Arm Cortex CPUs and NVIDIA's advanced GPU architecture, making it capable of delivering up to 100 TOPS (trillion operations per second) for running modern AI workloads efficiently. It's specifically engineered for robotics, drones, and embedded industrial devices that require real-time processing and autonomous decision-making capabilities. 
 
 
 ## Raspberry Pi

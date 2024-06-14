@@ -40,7 +40,7 @@
 ## Metrics
 <img src="https://github.com/Ndkopacz/LaunchLandRechargeDrone/blob/main/images/droneBuilds/Drone_Build_3_Stat.png"/><br>
 
-* Estimated Price Per Drone: $687
+* Estimated Price Per Drone: $719
 * Total Weight: 576g (876g with printed body)
 * Hover Flight Time: 11.8 minutes (200g body weight) and 5.9 minutes (500g body weight)
 

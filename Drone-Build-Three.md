@@ -52,7 +52,10 @@
 
 ## Parts Ordering:
 * GetFPV: 1001285474
-    * 
+    * $1029.19
 * SpeedyBee: 20208156
+    * $79.98
 * Amazon:
+    * $489.35
 * Drone Vision: 
+    * $33.40

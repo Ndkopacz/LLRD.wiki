@@ -17,7 +17,12 @@ Autodesk Fusion 360 is an integrated, cloud-based CAD, CAM, and CAE software tha
 
 ## 3D Printing
 
+## ROS
+[Online manual](https://emanual.robotis.com/docs/en/platform/turtlebot3/learn/#books)
 
+[Free Course](https://www.theconstruct.ai/robotigniteacademy_learnros/ros-courses-library/)
+
+## RVIS
 
 ## Gazibo
 This is an open source software for simulation that is purpose built to work with ROS

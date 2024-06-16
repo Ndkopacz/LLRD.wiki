@@ -26,15 +26,17 @@ _These metrics from the burndown chart reflect what was planned at the start and
 
 **Things that went well**
 
-*Write Here*
+It seems that most people have a pretty strong understanding of the technologies 
 
 **Things that we need to improve**
 
-*Write Here*
+Communications seems to be lacking. Although this is the first sprint, the tasks were simple enough that they should have been completed
 
 **One thing we will change next time**
 
-*Write Here*
+* Potentially enable notifications on discord
+* Use email more often 
+* Weekly message to see where everyone is at (able to solve road blocks sooner)
 
 ## Scrums
 Complete a new entry for each scrum. Enter the individual task numbers from GitHub, not just the total number of tasks.

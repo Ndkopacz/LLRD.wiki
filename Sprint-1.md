@@ -1,6 +1,6 @@
 # Sprint 1
 
-Product Goal: Make a cool drone lol
+Product Goal: Make a cool drone
 
 Sprint Goal: Have the team get used to the basic technologies that we will be using for communication. Additionally, begin planning and acquiring the basic components of the drone. At the end of this sprint the team will we aware of the sprint structure, associated technologies, and we will have a functional drone that can be manually controlled.
 

@@ -1,6 +1,6 @@
 # Sample Sprint
 
-Product Goal: 
+Product Goal: Make a cool drone
 
 Sprint Goal: 
 

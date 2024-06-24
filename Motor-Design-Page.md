@@ -9,4 +9,4 @@ Our rendinging of the model:
 The first test print with the renderable model went poorly as the internal coils were to fine and the shaft was disconnected to the body (as you would expect for a motor). We have made small modifications to sturdy up the design at the cost of detail.
 
 <img src="https://github.com/Ndkopacz/LaunchLandRechargeDrone/blob/main/images/modeling/motor/motor_printable.png"/><br>
-<img src="https://github.com/Ndkopacz/LaunchLandRechargeDrone/blob/main/images/modeling/motor/printed_renderable_motor.jpg"/><br>
+<img src="https://github.com/Ndkopacz/LaunchLandRechargeDrone/blob/main/images/modeling/motor/printed_renderable_motor_smaller.jpg"/><br>

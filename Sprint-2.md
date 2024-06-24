@@ -22,6 +22,7 @@ This is the second sprint that we are working on this epic. All that is left is 
 
 ### Body Work
 The purpose of this epic is to design and print a body that we will use for our drone.
+* [Modeling Purchased Components](Modeling-Purchased-Components)
 
 ## Metrics
 _These metrics from the burndown chart reflect what was planned at the start and what we completed by the end of the sprint._

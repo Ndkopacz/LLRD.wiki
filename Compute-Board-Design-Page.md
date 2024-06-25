@@ -8,5 +8,7 @@ Our rendering of the model:
 
 
 ## Printable Model
-
+### Notes
+* Need supports for elements that hand off the edge
+* Pins do not print well, need to remove them
 

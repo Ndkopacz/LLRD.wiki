@@ -15,6 +15,13 @@ Say a little bit about yourself
 * School Email: 
 * Phone: *optional*
 
+## Jorge Montes
+<img src="https://github.com/Ndkopacz/LaunchLandRechargeDrone/blob/main/images/TeamMemberImages/llrpfp.png"/><br>
+I am majoring in electrical engineering with an expected graduation date of May 2025. I'm very interested in furthering my understanding of mechatronics and hardware design/implementation, honing my skills through different software interfaces. Currently I'm seeking opportunities to gain practical experience in my field, but my involvement in this project as well as personal projects continue to push me forward.
+* Personal Email: jmmarquez000@gmail.com
+* School Email: jlmm01@colostate.edu
+* Phone: (719) 321-7010
+
 ## Dr. Sudeep Pasricha
 <img src="https://github.com/Ndkopacz/LaunchLandRechargeDrone/blob/main/images/TeamMemberImages/Sudeep-Pasricha-2018-scaled-e1630015682511-244x300.jpg"/><br>
 Dr. Pasricha is the supervising advisor for the LLR Drone project. For more information on him please visit his website.

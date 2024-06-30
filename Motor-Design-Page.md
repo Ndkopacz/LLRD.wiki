@@ -4,6 +4,9 @@ The renderable model was found [here](https://www.printables.com/model/179647-t-
 
 Our rendinging of the model:
 
+<img src="https://github.com/Ndkopacz/LaunchLandRechargeDrone/blob/main/images/modeling/motor/T-Motor_f2203.5_1500kv.png"/><br>
+
+
 
 ## Printable Model
 The first test print with the renderable model went poorly as the internal coils were to fine and the shaft was disconnected to the body (as you would expect for a motor). We have made small modifications to sturdy up the design at the cost of detail.

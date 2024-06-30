@@ -18,7 +18,7 @@ All purchased materials should be rendered with the following setup:
 * Set Aspect Ratio as 4:3 Presentation
 
 ### Saving Views
-* ALign the camera to where you would like it to stay
+* Align the camera to where you would like it to stay
 * Right click on 
 
 ## Final Render

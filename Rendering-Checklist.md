@@ -5,10 +5,13 @@ All purchased materials should be rendered with the following setup:
 * Create a "table" object directly underneath the component
 * Use the appearance tab in Fusion and go to Miscellaneous -> Ground Plane -> Surface - Measured - 10cm - Black
 
-### Environment This is the background of the image that will give it color and reflections
+### Environment This where the color comes from for reflections
 * Background should be Environment
 * Got to Environment Library and incorporate a downloaded HDRI
 * Use [this](https://polyhaven.com/a/cobblestone_street_night) HDRI to give the render color
+
+### Background
+* Set to solid color (167,151,122) to match background
 
 ### Camera
 * User Camera -> Perspective mode

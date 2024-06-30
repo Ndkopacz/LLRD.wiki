@@ -6,6 +6,8 @@ We are making slight alterations to the base model for rendering such as: ????
 
 Our rendering of the model:
 
+<img src="https://github.com/Ndkopacz/LaunchLandRechargeDrone/blob/main/images/modeling/compute_board/RP5.PNG"/><br>
+
 
 ## Printable Model
 ### Notes

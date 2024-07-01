@@ -22,13 +22,14 @@ Autodesk Fusion 360 is an integrated, cloud-based CAD, CAM, and CAE software tha
 
 [Free Course](https://www.theconstruct.ai/robotigniteacademy_learnros/ros-courses-library/)
 
-## RVIS
+## RViz
+Visualization tool for the ROS ecosystem. Visualize sensor data, robot states, etc.Used for monitoring and debugging sensor data and verifying the state of the robot.
 
 ## Gazibo
-This is an open source software for simulation that is purpose built to work with ROS
+This is an open source software for simulation that is purpose built to work with ROS. Has physics based engine and can test sensor feedback
 
 
-## JMav Sim
-Can be run in conjunction with mission planner
+## JMav Sim - Testing MAVLink
+Simulation tool designed for simulating MAVLink compatible drones. Used to simulate flight dynamics and test communications between the drone and the ground station.
 
 

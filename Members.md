@@ -22,6 +22,13 @@ I am majoring in electrical engineering with an expected graduation date of May 
 * School Email: jlmm01@colostate.edu
 * Phone: (719) 321-7010
 
+## Mitchell Ahrens
+
+I am currently a junior in electrical engineering at CSU, with a special interest in hardware development and design. Sticking with this interest, the LLR Drone project is of particular interest and will hopefully provide invaluable experince through this team.
+* Personal Email: mitchaahrens@gmail.com
+* School Email: mahrens@colostate.edu
+* Phone: (281) 728-8850
+
 ## Dr. Sudeep Pasricha
 <img src="https://github.com/Ndkopacz/LaunchLandRechargeDrone/blob/main/images/TeamMemberImages/Sudeep-Pasricha-2018-scaled-e1630015682511-244x300.jpg"/><br>
 Dr. Pasricha is the supervising advisor for the LLR Drone project. For more information on him please visit his website.

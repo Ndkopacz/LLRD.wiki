@@ -34,3 +34,11 @@
 ### Team
 * [Members](Members)
 * [Working Preferences](Working-Preferences)
+
+### Digital Notebook
+* [Weekly Work Plan (WWP Table)](Weekly-Work-Plan)
+* [Work Breakdown Structure (WBS table)](Work-Breakdown-Structure)
+* [Tasks and Timeline](Tasks-and-Timeline)
+* [Product Requirements](Product-Requirements)
+* [Product Specifications](Product-Specification)
+* [Budget](Budget)

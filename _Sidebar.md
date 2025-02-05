@@ -30,7 +30,7 @@
 
 ### Resources
 * [Relevant Papers](Relevant-papers)
-* [System Setup}(System-Setup-(Raspberry-Pi-5))
+* [System Setup](System-Setup-(Raspberry-Pi-5))
 
 ### Team
 * [Members](Members)
